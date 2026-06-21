@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Liberian Academy</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <img src="logo.jpeg" alt="Liberian Academy Logo">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Students</a></li>
+      <li><a href="#report">Report</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <h1 class="flash-title">The Liberian Academy</h1>
+    
+    <p class="badge">EST. 2023</p>
+    <p class="tagline">Learn. Grow. Impact.</p>
+    <p class="subtitle">Empowering Liberia's future leaders since 2023</p>
+    <a href="#report" class="btn">Submit Student Report</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About Us</h2>
+    <p>The Liberian Academy is dedicated to quality education and leadership development across Liberia. Founded in 2023, we align with UN SDG 4, 5, and 16.</p>
+  </div>
+</section>
+
+<section id="gallery" class="alt-bg">
+  <div class="wrap">
+    <h2>Meet Our National Advisory Council</h2>
+    <div class="gallery">
+      <div class="card">
+        <img src="tla1.jpeg" alt="Students">
+        <h3>Active Learning</h3>
+      </div>
+      <div class="card">
+        <img src="tla2.jpeg" alt="Classroom">
+        <h3>Leadership Training</h3>
+      </div>
+      <div class="card">
+        <img src="tla3.jpeg" alt="Outreach">
+        <h3>Community Outreach</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="report">
+  <div class="wrap">
+    <h2>Student Leader Report Portal</h2>
+    <p class="section-desc">Student leaders, submit your weekly/monthly reports here. Data will be saved when we add backend + JS later.</p>
+    
+    <div class="report-box">
+      <form class="report-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Student Leader Name</label>
+            <input type="text" placeholder="Enter full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label>County/Chapter</label>
+            <input type="text" placeholder="e.g. Montserrado Chapter" required>
+          </div>
+          
+          <div class="form-group">
+            <label>Report Type</label>
+            <select required>
+              <option value="">Select type</option>
+              <option>Weekly Report</option>
+              <option>Monthly Report</option>
+              <option>Event Report</option>
+              <option>Community Impact Report</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" required>
+          </div>
+        </div>
+        
+        <div class="form-group full">
+          <label>Activities Completed</label>
+          <textarea rows="4" placeholder="List activities, meetings, trainings conducted..." required></textarea>
+        </div>
+        
+        <div class="form-group full">
+          <label>Students Reached</label>
+          <input type="number" placeholder="Number of students impacted">
+        </div>
+        
+        <div class="form-group full">
+          <label>Challenges & Solutions</label>
+          <textarea rows="3" placeholder="What challenges did you face? How did you solve them?"></textarea>
+        </div>
+        
+        <div class="form-group full">
+          <label>Next Steps / Goals</label>
+          <textarea rows="3" placeholder="What are your plans for next period?"></textarea>
+        </div>
+        
+        <button type="submit" class="btn submit-btn">Submit Report</button>
+        <p class="note">* This is a demo form bro. Backend database will be connected later with JavaScript.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt-bg">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 The Liberian Academy.</p>
+  <p>Motto: Learn. Grow. Impact.</p>
+</footer>
+
+</body>
+</html>
