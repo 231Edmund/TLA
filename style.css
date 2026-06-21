@@ -3,10 +3,12 @@
   padding:0;
   box-sizing:border-box;
 }
-
+/*for smooth scrolling*/
+html{
+  scroll-behavior:smooth;
+}
 body{
   font-family:'Poppins', sans-serif;
-  scroll-behavior:smooth;
 }
 
 nav{
@@ -53,9 +55,21 @@ nav a:hover{
   align-items:center;
   justify-content:center;
   text-align:center;
-  background:linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-  color:white;
+  background-image: url(logo.jpeg);
+  background-position: center;
+  background-size: 30%;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(100px);
+  color:black;
   padding:20px;
+}
+.hero-text{
+  background-color: white;
+  opacity: 0.96;
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+  margin-top: 0;
 }
 .flash-title{
   font-family:'Righteous', cursive;
@@ -90,6 +104,8 @@ nav a:hover{
 }
 
 .badge{
+  background: linear-gradient(135deg, #ffe66d, #ff6b6b);
+  animation: flashGlow 3s ease-in-out infinite;
   display:inline-block;
   padding:10px 25px;
   border:2px solid white;
