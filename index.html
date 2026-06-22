@@ -6,134 +6,147 @@
 <title>The Liberian Academy</title>
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
-
-<nav>
-  <div class="wrap">
-    <img src="logo.jpeg" alt="Liberian Academy Logo">
-    <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#gallery">Students</a></li>
-      <li><a href="#report">Report</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<section id="home" class="hero">
-  <div class="hero-text">
-    <h1 class="flash-title">The Liberian Academy</h1>
-    
-    <p class="subtitle">Liberia's first student-owned, base, and operated NGO</p>
-    <p class="badge">EST. 2023</p>
-    <p class="tagline">Learn. Grow. Impact.</p>
-    <a href="#report" class="btn">Submit Student Report</a>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap">
-    <h2>About Us</h2>
-    <p>The Liberian Academy is dedicated to quality education and leadership development across Liberia. Founded in 2023, we align with UN SDG 4, 5, and 16.</p>
-  </div>
-</section>
-
-<section id="gallery" class="alt-bg">
-  <div class="wrap">
-    <h2>Meet Our National Advisory Council</h2>
-    <div class="gallery">
-      <div class="card">
-        <img src="tla1.jpeg" alt="Students">
-        <h3>Active Learning</h3>
+  <header>
+    <img src="logo.jpeg" alt="TLA-logo" class="logo">
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#students">Students</a></li>
+        <li><a href="#work">Program</a></li>
+        <li><a href="#founder">Founder</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2 class="description">Liberia's first student owned, based, and operated NGO</h2>
+        <p>"Shifting the paradigm one student at a time"</p>
+        <p class="motto">Learn Grow Impact</p>
+        <a href="#report" class="btn">Submit Student Report</a>
       </div>
-      <div class="card">
-        <img src="tla2.jpeg" alt="Classroom">
-        <h3>Leadership Training</h3>
+    </section>
+    <section id="about">
+      <div class="wrap">
+        <h2>About Us</h2>
+        <p>The Liberian Academy (TLA) is a first-of-its-kind student-owned, based, and operated non-profit NGO dedicated primarily to advocating for the increased participation of students in the various aspects of nation-building.</p>
+        <p>TLA was founded on June 28, 2025 and currently has auxiliaries (County Chapters) in nine (9) of Liberia's fifteen (15) counties.</p>
+        <ul>
+          <li><i class="material-icons">check_circle</i>Respect</li>
+          <li><i class="material-icons">check_circle</i>Integrity</li>
+          <li><i class="material-icons">check_circle</i>Decency</li>
+          <li><i class="material-icons">check_circle</i>Creativity                                 </li>
+        </ul>
+        <div class="committees">
+          <div class="committee">
+            <h3>Programs Planning & Evaluation Committee</h3>
+            <p>This committee is responsible for developing, monitoring, and assessing the impact of all organizational programs.</p>
+          </div>
+          <div class="committee">
+            <h3>Mobilization, Outreach, and Recruitment Committee</h3>
+            <p>This committee is responsible for exapnding TLA's reach, attracting new members, and promoting the organization's vision.</p>
+          </div>
+          <div class="committee">
+            <h3>Amendments Committee</h3>
+            <p>This committee is responsible for overseeing revisions to the constitution and ensuring alignment with the evolving needs of the organization.</p>
+          </div>
+          <div class="committee">
+            <h3>Disciplinary and Wellness Committee</h3>
+            <p>This committee is responsible for overseeing member conduct, enforces the code of ethics, and provides guidance on behavorial matters.</p>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <img src="tla3.jpeg" alt="Outreach">
-        <h3>Community Outreach</h3>
+    </section>
+    <section id="students">
+      <div class="wrap">
+        <h2>Meet Our National Advisory Council</h2>
+        <div class="gallery">
+          <div class="card">
+            <img src="tla1.jpeg" alt="photo">
+            <h3>Active Learning</h3>
+          </div>
+          <div class="card">
+            <img src="tla2.jpeg" alt="tla-photo">
+            <h3>Leadership Training</h3>
+          </div>
+          <div class="card">
+             <img src="tla3.jpeg" alt="tla-photo">
+             <h3>Community Outreach</h3>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="report">
-  <div class="wrap">
-    <h2>Student Leader Report Portal</h2>
-    <p class="section-desc">Student leaders, submit your weekly/monthly reports here. Data will be saved when we add backend + JS later.</p>
-    
-    <div class="report-box">
-      <form class="report-form">
-        <div class="form-grid">
-          <div class="form-group">
-            <label>Student Leader Name</label>
-            <input type="text" placeholder="Enter full name" required>
-          </div>
-          
-          <div class="form-group">
-            <label>County/Chapter</label>
-            <input type="text" placeholder="e.g. Montserrado Chapter" required>
-          </div>
-          
-          <div class="form-group">
-            <label>Report Type</label>
-            <select required>
-              <option value="">Select type</option>
-              <option>Weekly Report</option>
-              <option>Monthly Report</option>
-              <option>Event Report</option>
-              <option>Community Impact Report</option>
-            </select>
-          </div>
-          
-          <div class="form-group">
-            <label>Date</label>
-            <input type="date" required>
+    </section>
+    <section id="work">
+      <div class="wrap">
+        <h2>Our Flagship Programs Done</h2>
+        <div class="program">
+          <h3>Think Youth Initiatives</h3>
+          <!-- Make this h4 larger-->
+          <h4><em>Empowering Liberia's Future Leaders</em></h4>
+          <p>At The Liberian Academy (TLA), we believe that today's youth are the architect of tomorrow's world. The <b>Think Youth Initiatives</b> is our nationwide flagship program designed to equip high school students across all 15 political sub-divisions of Liberia with the knowledge, critical thinking skills, and confidence they need to tackle pressing global and local issues.</p>
+          <h4>Milestones & Momentum: Moving into Phase 2</h4>
+          <p>Following the immense success of Phase 1&mdash;which was vibrantly executed across Monrovia and its environs&mdash;the project has garnered international momentum. Thanks to this proven track record, we have successfully secured vital expansion funding through the <b>Global Youth Mobilization Youth Empowerment Fund</b>, an initiative of the <b>European Union</b> and other dedicated partners. <br><br>This critical support has allowed us to kickstart <b>Phase 2</b>, which is currently active and expanding our reach deep into rural and underserved communities across Liberia, fulfilling our promise of nationwide inclusivity.</p>
+          <h4>Why it Matters</h4>
+          <p>Many Liberian students face steep barriers to leadership development, including a severe lack of access to credible information regarding global affairs and prohibitive events. The "Think Youth Initiatives" Project bridges this gap by offering affordable, and often fully funded or partially funded, entry points for students from all socio-economic backgrounds. We are democratizing leadership training so that no briliiant young mind is left behind.</p>
+          <h4>Our Core Focus Areas</h4>
+          <p>Through interactive workshops, academic seminars, and large-scale symposiums, we bring together students, experts, and community leaders to advocate for change across multiple sectors:</p>
+          <ul>
+            <li><strong>STEM Education Awareness:</strong>Advocating for Science, Technology, Engineering, and Math integration in high school curricula.</li> <br>
+            <li><strong>Gender Equity & Youth Empowerment:</strong>Addressing disparities and fostering equal opportunities for all genders.</li> <br>
+            <li><strong>Health, Wellbeing & Substance Abuse Resistance:</strong>Educating youth on personal health and providing coping strategies against drug abuse.</li> <br>
+            <li><strong>Climate Justice:</strong>Raising vital awareness about climate change and its disproportionate impact on vulnerable communities.</li> <br>
+            <li><strong>Entrepreneurship & Volunteerism:</strong>Encouraging innovative business thinking, civic responsibility, and community engagement.</li>
+          </ul>
+          <h4>The Vision for Impact</h4>
+          <p>We are not just training individuals; we are starting a movement. By deploying community-based initiatives, our participants take what they learn in the classroom and apply it directly to real-world local challenges. This creates a massive ripple effect, converting students into active agents of change who will fundamentally transform Liberia's education, health, and environmental landscapes for generations to come.</p>
+          <div class="image-grid">
+            <div class="image-card"><img src="Think-Youth_Initiatives.jpg" alt="Think Youth Initiatives"></div>
           </div>
         </div>
-        
-        <div class="form-group full">
-          <label>Activities Completed</label>
-          <textarea rows="4" placeholder="List activities, meetings, trainings conducted..." required></textarea>
+        <div class="program">
+          <h3>Promoting Grassroots Academics in Liberia (P-GRAiL)</h3>
+          <h4><em>Reigniting the Spirit of Academia from the Ground Up</em></h4>
+          <p>A critical challenge facing the Liberian education sector today is the lack of structured academic engagement at the foundational level. Without early opportunities to compete and collaborate, young students often miss out on developing essential lifelong skills like critical thinking, public speaking, and teamwork. P-GRAiL is a direct response to this gap&mdash;reigniting academic excellence right from the upper elementary and junior high levels.</p>
+          <h4>Our Strategic Goals</h4>
+          <p>Operating throughout the academic year, P-GRAiL is on a mission to expand educational horizons in both rural environments and underserved slum communities across Montserrado, Lofa, Grand Bassa, and Maryland Counties. Our targets include:</p>
+          <ul>
+            <li>Engaging over 500 students aged 9-15 in structured academic programs.</li>
+            <li>Reaching at least 50 schools in vulnerable, underserved, and rural areas.</li>
+            <li>Establishing permanent P-GRAiL Clubs to maintain an ongoing network of excellence. Empowering the top 10% of participants through tangible academic scholarships.</li>
+          </ul>
+          <h4>Bringing Learning to Life</h4>
+          <p>P-GRAiL achieves its goals by blending rigorous academic competiton with deep, meaningful mentorship: </p>
+          <p><strong>Geniuses in the Making Roundtable: </strong>Our cornerstone mentorship program where experienced scholars lead hands-on workshops in research, essay writing, public speaking, and debate fundamentals.</p>
+          <p><strong>The Main Competition:</strong> A thrilling, multi-school showcase featuring tournaments in Quizzing, Debates, Spelling Bees, Poetry, and Essay Writing. Top performers are celebrated with trophies, medals, and cash incentives to reward their hard work.</p>
+          <p><strong>P-GRAiL Clubs:</strong> Long-term school chapters that provide a continuing, safe space for students to collaborate, share academic resources, and prepare for future challenges.</p>
+          <h4>The Renaissance of the Liberian Student</h4>
+          <p>P-GRAiL is more than a competition&mdash;it is a sustainable framework for academic rebirth. By evaluating our impact through data and publishing our insights in annual community newsletters, we are dedicated to building an academically charged society where young students are proudly ushered into their roles as Liberia's next great breed of thinkers and leaders.</p>
+          <!-- Insert pictures later -->
+          <div class="image-grid">
+            <div class="image-card"><img src="P-GRAiL.jpg" alt="P-GRAiL"></div>
+          </div>
         </div>
-        
-        <div class="form-group full">
-          <label>Students Reached</label>
-          <input type="number" placeholder="Number of students impacted">
-        </div>
-        
-        <div class="form-group full">
-          <label>Challenges & Solutions</label>
-          <textarea rows="3" placeholder="What challenges did you face? How did you solve them?"></textarea>
-        </div>
-        
-        <div class="form-group full">
-          <label>Next Steps / Goals</label>
-          <textarea rows="3" placeholder="What are your plans for next period?"></textarea>
-        </div>
-        
-        <button type="submit" class="btn submit-btn">Submit Report</button>
-        <p class="note">* This is a demo form bro. Backend database will be connected later with JavaScript.</p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="alt-bg">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea rows="5" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-  </div>
-</section>
-
+      </div>
+    </section>
+    <section id="founder">
+      <div class="wrap">
+        <h2>Meet our Founder</h2>
+        <div class="image-card"><img src="Smaila.jpg" alt="Smaila"> <p>Amb. Smaila A. Kiazolu, Jr. (Head Mentor)</p></div>
+      </div>
+      <p><strong>Amb. Smaila A. Kiazolu, Jr.</strong> is the Founder and Head Mentor of The Liberian Academy, a youth-led edcucational platform dedicated to promoting academic excellence, leadership development, critical thinking, and lifelong learning among young Liberians. Driven by a passion for education and youth empowerment, he has devoted his leadership journey to creating opportunities that equip students and young professionals with the knowlegde, skills, and confidence needed to succeed and make meaningful contributions to society.</p>
+      <p>Currently a student at the University of Liberia, Smaila combines academic pursuits with active leadership and service. He serves as <strong>Assistant Secretary for Academic Activities of the Liberia National Students Union (LINSU),</strong> where he contributes to initiatives that promote academic excellence, intellectual engagement, and educational advocacy among students across the country.</p>
+      <p>As Head Mentor of The Liberian Academy, he provides strategic direction for the organization's programs and activities, overseeing mentorship initiatives, academic competitions, leadership training, and capacity-building opportunities designed to nurture the next generation of Liberian leaders. Under his leadership, the Academy has become a platform where young people are encouraged to learn, grow, and unlock their full potential.</p>
+      <p>Smaila also serves as a <strong>Quiz Administrator with the Liberia Institute for Knowledge Excellence (LIKE)</strong> and is a proud <strong>member of the Liberia National Quizzing Team,</strong> reflecting his longstanding commitment to academic excellence and intellectual development.</p>
+      <p>Beyond his national engagements, Smaila is an <strong>Aspire Leaders Program and Aspire AI-Integrated Leadership Program Alumnus,</strong> having received leadership training facilitated by Havard Business School faculty and Fortune 500 executives. He is also an <strong>IEP Ambassador for Global Economy and Transformative Peace,</strong> promoting youth leadership, global citizenship, peacebuilding, and sustainable development.</p>
+      <p>His leadership philosophy is built on service, integrity, continuous learning, and the belief that education remains one of the most powerful tools for personal and national transformation. Through The Liberian Academy, he continues to inspire young people to pursue excellence, embrace leadership, and become catalysts for positive change in their communities.</p>
+      <p>Smaila envisions a Liberia where every young person has access to quality educational opportunities, transformative mentorship, and the support needed to realize their fullest potential and contribute meaningfully to national development.</p>
+    </section>
+    <!-- Contact form will be added once we learn backend -->
+  </main>
 <footer>
   <p>© 2026 The Liberian Academy.</p>
   <p>Motto: Learn. Grow. Impact.</p>
